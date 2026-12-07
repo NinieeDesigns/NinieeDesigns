@@ -1,11 +1,25 @@
-# Aniebiet Peter
+# Aniebiet Peter 👋
 
-Product Designer. Curious about technology and the process of making things.
+Product Designer interested in the intersection of design, technology and product development.
 
-I work across digital products, interfaces and ideas that sometimes find their way into code.
+I enjoy understanding how things work, exploring ideas and turning complex problems into thoughtful digital experiences. Lately, I've been spending more time experimenting with code and building things beyond the design canvas.
 
-### Interests
-Product Design · Technology · AI · Creative Development
+### A little about me
 
-### Elsewhere
-[Portfolio](https://anii.framer.website/) · [LinkedIn](https://www.linkedin.com/in/aniebiet-peter-5ba80323a/) 
+- 🎨 Designing digital products and experiences.
+- 🧩 Interested in product thinking, design systems and interaction design.
+- 🤖 Exploring AI-assisted development and creative technology.
+- 💻 Experimenting with frontend development and bringing ideas to life.
+
+### Tools & Technologies
+
+**Design:** Figma · FigJam · Framer · Adobe Creative Suite
+
+**Development:** HTML · CSS · JavaScript *(exploring)*
+
+### Around the web
+
+- [Portfolio](https://aniebietpeter.framer.website/)
+- [LinkedIn](https://www.linkedin.com/in/aniebiet-peter-5ba80323a/)
+
+---
